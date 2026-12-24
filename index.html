@@ -1,0 +1,44 @@
+
+<!DOCTYPE html>
+<html>
+  
+  <head>
+
+  <title>home</title>
+  <link rel="stylesheet" href="/index.css" />
+    
+  </head>
+  
+  
+  <body>
+
+       <nav class="navbar">
+        <div class="navbar-container">
+          <a href="index.html" class="navbar-logo">Test </a>
+        <button class="navbar-toggle">
+          <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+        </button>
+        <ul class="navbar-menu">
+          <li><a href="#" class="active">Home</a></li>
+          <li><a href="#">Friends</a></li>
+          <li><a href="#">Parametre</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Quit</a></li>
+        </ul>
+        </div>
+       </nav>
+
+    <script >
+      const navbarToggle = document.querySelector('.navbar-toggle');
+      const navbarMenu = document.querySelector('.navbar-menu');
+      console.log('start')
+
+      navbarToggle.addEventListener('click', () => {
+        console.log('clicked')
+        navbarToggle.classList.toggle('active');
+        navbarMenu.classList.toggle('active');
+      })
+    </script>
+      
+  </body>
+</html>       
